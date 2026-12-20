@@ -1,4 +1,4 @@
-```java
+
 package com.skillgap.config;
 
 import com.skillgap.repository.AppUserRepository;
