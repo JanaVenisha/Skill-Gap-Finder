@@ -45,7 +45,8 @@ public class SecurityConfig {
     "http://localhost:5501",
     "http://127.0.0.1:5501",
     "http://localhost:8080",
-    "https://skill-gap-finder-frontend-exsckytr1-jana-9e7f.vercel.app"
+    "https://skill-gap-finder-frontend-exsckytr1-jana-9e7f.vercel.app",
+    "https://skill-gap-finder-frontend.vercel.app"
 ));
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource(); source.registerCorsConfiguration("/**", config); return source;
     }
