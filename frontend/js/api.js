@@ -1,5 +1,5 @@
 (() => {
-  const API_BASE = window.SKILL_GAP_API || "http://127.0.0.1:8080/api";
+  const API_BASE = window.SKILL_GAP_API || (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" ? "http://127.0.0.1:8080/api" : "https://skill-gap-backend-1lyk.onrender.com/api");
   async function request(path, options = {}) {
     const config = { method: options.method || "GET", credentials: "include", headers: { "Content-Type": "application/json", ...(options.headers || {}) } };
     if (options.body !== undefined) config.body = JSON.stringify(options.body);
